@@ -1,0 +1,105 @@
+Year,MonthNumber,Month,Monthly Average Index,Category
+2015,5,May,242.33333333333334,High Pollution
+2015,6,June,191.92,Moderate
+2015,7,July,138.1290322580645,Moderate
+2015,8,August,147.1,Moderate
+2015,9,September,194.46666666666667,Moderate
+2015,10,October,263.51724137931035,High Pollution
+2015,11,November,358.0344827586207,High Pollution
+2015,12,December,300.7096774193548,High Pollution
+2016,1,January,369.64516129032256,High Pollution
+2016,2,February,293.1034482758621,High Pollution
+2016,3,March,237.85185185185185,High Pollution
+2016,4,April,270.5,High Pollution
+2016,5,May,246.06451612903226,High Pollution
+2016,6,June,208.31034482758622,High Pollution
+2016,7,July,145.64,Moderate
+2016,8,August,104.5,Moderate
+2016,9,September,163.1,Moderate
+2016,10,October,270.93548387096774,High Pollution
+2016,11,November,374.06666666666666,High Pollution
+2016,12,December,364.5483870967742,High Pollution
+2017,1,January,304.258064516129,High Pollution
+2017,2,February,267.0,High Pollution
+2017,3,March,211.0,High Pollution
+2017,4,April,226.56666666666666,High Pollution
+2017,5,May,248.7741935483871,High Pollution
+2017,6,June,173.82758620689654,Moderate
+2017,7,July,98.38709677419355,Clean
+2017,8,August,102.90322580645162,Moderate
+2017,9,September,138.63333333333333,Moderate
+2017,10,October,284.7,High Pollution
+2017,11,November,360.93333333333334,High Pollution
+2017,12,December,316.35483870967744,High Pollution
+2018,1,January,327.83870967741933,High Pollution
+2018,2,February,242.75,High Pollution
+2018,3,March,203.03225806451613,High Pollution
+2018,4,April,222.26666666666668,High Pollution
+2018,5,May,217.0,High Pollution
+2018,6,June,202.3,High Pollution
+2018,7,July,103.83870967741936,Moderate
+2018,8,August,111.12903225806451,Moderate
+2018,9,September,111.63333333333334,Moderate
+2018,10,October,268.61290322580646,High Pollution
+2018,11,November,334.96666666666664,High Pollution
+2018,12,December,360.2258064516129,High Pollution
+2019,1,January,327.7096774193548,High Pollution
+2019,2,February,242.39285714285714,High Pollution
+2019,3,March,184.16129032258064,Moderate
+2019,4,April,210.73333333333332,High Pollution
+2019,5,May,220.61290322580646,High Pollution
+2019,6,June,189.36666666666667,Moderate
+2019,7,July,134.0,Moderate
+2019,8,August,86.19354838709677,Clean
+2019,9,September,98.06666666666666,Clean
+2019,10,October,233.83870967741936,High Pollution
+2019,11,November,312.23333333333335,High Pollution
+2019,12,December,337.2903225806452,High Pollution
+2020,1,January,285.6774193548387,High Pollution
+2020,2,February,241.20689655172413,High Pollution
+2020,3,March,128.2258064516129,Moderate
+2020,4,April,109.8,Moderate
+2020,5,May,143.74193548387098,Moderate
+2020,6,June,123.26666666666667,Moderate
+2020,7,July,83.80645161290323,Clean
+2020,8,August,63.87096774193548,Clean
+2020,9,September,118.4,Moderate
+2020,10,October,265.48387096774195,High Pollution
+2020,11,November,327.93333333333334,High Pollution
+2020,12,December,331.8709677419355,High Pollution
+2021,1,January,324.03225806451616,High Pollution
+2021,2,February,287.7857142857143,High Pollution
+2021,3,March,223.48387096774192,High Pollution
+2021,4,April,201.76666666666668,High Pollution
+2021,5,May,144.38709677419354,Moderate
+2021,6,June,147.3,Moderate
+2021,7,July,110.06451612903226,Moderate
+2021,8,August,106.74193548387096,Moderate
+2021,9,September,78.43333333333334,Clean
+2021,10,October,173.16129032258064,Moderate
+2021,11,November,376.5,High Pollution
+2021,12,December,335.96774193548384,High Pollution
+2022,1,January,278.5483870967742,High Pollution
+2022,2,February,224.78571428571428,High Pollution
+2022,3,March,217.19354838709677,High Pollution
+2022,4,April,255.4,High Pollution
+2022,5,May,212.16129032258064,High Pollution
+2022,6,June,190.03333333333333,Moderate
+2022,7,July,87.29032258064517,Clean
+2022,8,August,93.25806451612904,Clean
+2022,9,September,104.43333333333334,Moderate
+2022,10,October,210.0,High Pollution
+2022,11,November,320.6,High Pollution
+2022,12,December,319.2258064516129,High Pollution
+2023,1,January,311.2903225806452,High Pollution
+2023,2,February,237.32142857142858,High Pollution
+2023,3,March,169.61290322580646,Moderate
+2023,4,April,179.53333333333333,Moderate
+2023,5,May,170.67741935483872,Moderate
+2023,6,June,129.76666666666668,Moderate
+2023,7,July,83.70967741935483,Clean
+2023,8,August,116.48387096774194,Moderate
+2023,9,September,107.83333333333333,Moderate
+2023,10,October,218.93548387096774,High Pollution
+2023,11,November,372.8666666666667,High Pollution
+2023,12,December,348.03225806451616,High Pollution

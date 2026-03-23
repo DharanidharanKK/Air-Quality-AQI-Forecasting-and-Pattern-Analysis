@@ -1,0 +1,110 @@
+{
+  "city": "Delhi",
+  "source_csv": "data\\raw\\Delhi_AQIBulletins.csv",
+  "date_range": {
+    "start": "2015-05-01",
+    "end": "2023-12-31"
+  },
+  "eda": {
+    "missing_dates": 24,
+    "abnormal_jumps": 61,
+    "abnormal_jump_threshold": 135.89659072943448,
+    "missing_station_values": 13,
+    "top_pollutants": [
+      {
+        "Prominent Pollutant": "PM2.5",
+        "Days": 2537
+      },
+      {
+        "Prominent Pollutant": "PM10",
+        "Days": 2137
+      },
+      {
+        "Prominent Pollutant": "O3",
+        "Days": 502
+      },
+      {
+        "Prominent Pollutant": "CO",
+        "Days": 296
+      },
+      {
+        "Prominent Pollutant": "NO2",
+        "Days": 163
+      }
+    ]
+  },
+  "forecasting": {
+    "window_size": 7,
+    "train_rows": 2795,
+    "test_rows": 365,
+    "best_model": "Gradient Boosting Regressor",
+    "best_metrics": {
+      "Model": "Gradient Boosting Regressor",
+      "MAE": 30.667203609532933,
+      "RMSE": 41.32180566244005,
+      "MAPE": 18.762663330833483,
+      "R2": 0.8459539384164355
+    }
+  },
+  "clustering": {
+    "cluster_ranges": [
+      {
+        "Cluster": "Low Pollution",
+        "Days": 1220,
+        "Min Index": 41,
+        "Max Index": 171,
+        "Mean Index": 111.36967213114754,
+        "Median Index": 109.0,
+        "Share %": 38.81641743557111
+      },
+      {
+        "Cluster": "Medium Pollution",
+        "Days": 1122,
+        "Min Index": 172,
+        "Max Index": 294,
+        "Mean Index": 231.99465240641712,
+        "Median Index": 232.0,
+        "Share %": 35.69837734648425
+      },
+      {
+        "Cluster": "High Pollution",
+        "Days": 801,
+        "Min Index": 295,
+        "Max Index": 497,
+        "Mean Index": 357.414481897628,
+        "Median Index": 352.0,
+        "Share %": 25.48520521794464
+      }
+    ]
+  },
+  "seasonal": {
+    "consistent_high_months": [
+      "January",
+      "February",
+      "April",
+      "May",
+      "October",
+      "November",
+      "December"
+    ],
+    "highest_month": {
+      "MonthNumber": 11,
+      "Month": "November",
+      "Average_Index": 348.6816091954023,
+      "Std_Index": 24.940945729468652,
+      "High_Pollution_Frequency": 1.0,
+      "Category": "High Pollution",
+      "Consistently High": true
+    },
+    "lowest_month": {
+      "MonthNumber": 8,
+      "Month": "August",
+      "Average_Index": 103.57562724014336,
+      "Std_Index": 22.678262047339565,
+      "High_Pollution_Frequency": 0.0,
+      "Category": "Moderate",
+      "Consistently High": false
+    },
+    "insight": "Delhi shows a strong seasonal pollution cycle. November has the highest average AQI (348.7), while August is the cleanest month on average (103.6). Consistently high-pollution months are: January, February, April, May, October, November, December. Overall, pollution worsens after the monsoon and peaks in late autumn to winter."
+  }
+}
